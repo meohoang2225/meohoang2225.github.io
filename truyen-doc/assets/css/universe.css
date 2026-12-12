@@ -1,0 +1,294 @@
+/* =========================================================
+   VŨ TRỤ CÁNH BƯỚM: nút 🦋 trong chương + "Truyện liên quan"
+   ========================================================= */
+
+/* ---------- Nút 🦋 cuối đoạn văn ---------- */
+
+.bf-mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 1.7em;
+    height: 1.7em;
+    margin-left: 2px;
+    padding: 0;
+
+    vertical-align: middle;
+
+    border: 1px solid rgba(126, 87, 194, 0.35);
+    border-radius: 50%;
+
+    background: rgba(126, 87, 194, 0.08);
+
+    font-size: 0.8em;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: transform 0.15s ease, background 0.15s ease;
+    animation: bf-flutter 3.2s ease-in-out 1s 2;
+}
+
+/* Emoji vẽ bằng CSS để không lọt vào chức năng nghe truyện. */
+.bf-mark::before {
+    content: "🦋";
+}
+
+.bf-mark:hover,
+.bf-mark:focus-visible,
+.bf-mark.is-open {
+    background: rgba(126, 87, 194, 0.2);
+    transform: scale(1.12);
+}
+
+.bf-mark:focus-visible {
+    outline: 2px solid #7e57c2;
+    outline-offset: 2px;
+}
+
+@keyframes bf-flutter {
+    0%, 100% { transform: rotate(0deg); }
+    10% { transform: rotate(-12deg) scale(1.08); }
+    20% { transform: rotate(10deg) scale(1.08); }
+    30% { transform: rotate(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bf-mark { animation: none; transition: none; }
+}
+
+
+/* ---------- Thẻ mở ra khi bấm ---------- */
+
+.bf-card {
+    margin: -0.3em 0 1.2em;
+    padding: 12px 14px;
+
+    border-left: 3px solid #7e57c2;
+    border-radius: 0 10px 10px 0;
+
+    background: rgba(126, 87, 194, 0.07);
+
+    font-size: 0.82em;
+    line-height: 1.55;
+}
+
+.bf-card[hidden] {
+    display: none;
+}
+
+.bf-entry + .bf-entry {
+    margin-top: 12px;
+    padding-top: 12px;
+
+    border-top: 1px dashed rgba(126, 87, 194, 0.3);
+}
+
+.bf-lead,
+.bf-hint,
+.bf-story,
+.bf-actions {
+    display: block;
+}
+
+.bf-lead {
+    font-weight: 700;
+    color: #5e35b1;
+}
+
+.bf-hint {
+    margin-top: 4px;
+    font-style: italic;
+    opacity: 0.85;
+}
+
+.bf-story {
+    margin-top: 6px;
+    font-weight: 700;
+}
+
+.bf-actions {
+    margin-top: 6px;
+}
+
+.bf-link {
+    display: inline-block;
+    margin-right: 14px;
+
+    color: #5e35b1;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bf-link:hover {
+    text-decoration: underline;
+}
+
+.bf-link-soft {
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+
+/* ---------- Mục "Truyện liên quan" ---------- */
+
+.universe-related {
+    max-width: 640px;
+    margin: 28px auto 0;
+    padding: 18px 18px 14px;
+
+    border: 1px solid rgba(126, 87, 194, 0.3);
+    border-radius: 12px;
+
+    background: rgba(126, 87, 194, 0.05);
+}
+
+.universe-related[hidden] {
+    display: none;
+}
+
+.ur-title {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.ur-intro {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.55;
+    opacity: 0.85;
+}
+
+.ur-chain + .ur-chain {
+    margin-top: 18px;
+}
+
+.ur-chain-title {
+    font-weight: 700;
+    color: #5e35b1;
+}
+
+.ur-teaser {
+    margin-top: 2px;
+    font-size: 14px;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.ur-steps {
+    margin: 10px 0 0;
+    padding-left: 22px;
+}
+
+.ur-step {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.ur-step a.ur-name {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted currentColor;
+}
+
+.ur-step a.ur-name:hover {
+    color: #5e35b1;
+}
+
+.ur-step.is-current .ur-name {
+    font-weight: 700;
+}
+
+.ur-here,
+.ur-label {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 1px 8px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.ur-here {
+    background: #7e57c2;
+    color: #fff;
+}
+
+.ur-label {
+    background: rgba(126, 87, 194, 0.12);
+    color: #5e35b1;
+}
+
+.ur-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 12px;
+}
+
+.ur-nav-link {
+    flex: 1 1 200px;
+
+    padding: 10px 12px;
+
+    border: 1px solid rgba(126, 87, 194, 0.3);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.6);
+    color: inherit;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.ur-nav-link small {
+    display: block;
+
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 0.7;
+}
+
+.ur-nav-next {
+    text-align: right;
+}
+
+.ur-nav-link:hover {
+    border-color: #7e57c2;
+}
+
+.ur-extra {
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.ur-extra a {
+    color: #5e35b1;
+}
+
+
+/* ---------- Giao diện tối ---------- */
+
+body.reader-dark .bf-lead,
+body.reader-dark .bf-link,
+body.reader-dark .ur-chain-title,
+body.reader-dark .ur-label,
+body.reader-dark .ur-extra a,
+body.reader-dark .ur-step a.ur-name:hover {
+    color: #b39ddb;
+}
+
+body.reader-dark .bf-card,
+body.reader-dark .universe-related {
+    background: rgba(179, 157, 219, 0.08);
+}
+
+body.reader-dark .ur-nav-link {
+    background: #1c1c1c;
+    border-color: #3a3a3a;
+}
