@@ -2488,5 +2488,21 @@
       "Tình cảm",
       "Tâm lý"
     ]
+  },
+  {
+    "id": "ong-vua-gao-ghi-nham-mot-chu",
+    "title": "Ông Vua Gạo Ghi Nhầm Một Chữ",
+    "author": "Ngô Khải Hưng",
+    "description": "Ba mươi năm đứng ở dãy gạo chợ đầu mối Cầu Nghệ, Phạm Hữu Quý, người cả chợ gọi là Quý Gạo, chưa từng giao nhầm một bao. Ông không dùng máy tính, không dùng điện thoại thông minh, chỉ có một cuốn sổ bìa đỏ ghi tay mọi đơn hàng từ Lào Cai tới Cà Mau, và một câu cửa miệng: gạo Điện Biên của Quý không bao giờ đi lạc. Tháng chạp năm ấy, cháu gái ông là Phạm Mai, cử nhân logistics vừa nghỉ việc ở một sàn thương mại điện tử, về chợ với một cái máy in tem, một ứng dụng quản lý kho và quyết tâm số hóa ông nội. Cùng lúc, Lưu Thế Sang, gã livestream bán gạo có ba trăm nghìn người theo dõi, mở sạp ngay đối diện, tuyên bố mình là Vua Gạo mới. Giữa cuộc chiến giá trước Tết, những màn livestream lúc ba giờ sáng, một con mèo tên Tạ chuyên ngủ trên bao gạo đắt nhất và một lô hàng Tết hai mươi bao gửi cho homestay của chị Tám trên Sa Pa, ông Quý đeo nhầm kính của vợ và viết vào phiếu gửi hàng một chữ: Sa Kỳ. Hai mươi bao gạo Điện Biên lên xe khách xuôi về một cảng cá ở Quảng Ngãi, nơi cũng có một bà Tám bán gạo, và lần đầu tiên trong ba mươi năm, gạo của Quý đi lạc. Một truyện hài hước về chữ tín, về những cuốn sổ tay không chịu chết, về hai thế hệ chỉ cãi nhau vì thương nhau, và về một chữ viết nhầm mà không ai trong chợ biết rồi sẽ đi xa đến đâu.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 7,
+    "latestChapter": "007",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Hài hước",
+      "Thương trường",
+      "Gia đình"
+    ]
   }
 ]
