@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "name": "Vũ trụ Sổ Mực",
+  "intro": "Mỗi truyện đọc riêng vẫn trọn vẹn. Nhưng một chi tiết nhỏ ở truyện này có thể đổi cả số phận ở truyện kia. Gặp biểu tượng 🦋 trong chương, bấm vào để biết nó nối tới đâu.",
+  "chains": [
+    {
+      "id": "bon-muoi-phut",
+      "title": "Chuỗi Bốn Mươi Phút",
+      "teaser": "Một việc nhỏ dưới đáy hồ lúc ba giờ sáng, và một con số đi theo suốt ba câu chuyện.",
+      "stories": [
+        { "novel": "chin-muoi-ngay-truoc-khi-lang-chim", "label": "Mở đầu" },
+        { "novel": "tieng-trong-truong-duoi-day-ho" },
+        { "novel": "bon-muoi-phut-lech-gio" },
+        { "novel": "chuyen-do-cuoi-tre-bon-muoi-phut" }
+      ]
+    },
+    {
+      "id": "mot-chu-viet-nham",
+      "title": "Chuỗi Một Chữ Viết Nhầm",
+      "teaser": "Một chữ ghi nhầm trên phiếu gửi gạo, rẽ thành hai con đường cách nhau một nghìn cây số.",
+      "stories": [
+        { "novel": "ong-vua-gao-ghi-nham-mot-chu", "label": "Gốc" },
+        { "novel": "bua-com-giao-thua-thieu-mot-bao-gao", "label": "Nhánh Sa Pa" },
+        { "novel": "muoi-mot-nguoi-tren-tau-chin-nguoi", "label": "Nhánh Sa Kỳ", "after": "ong-vua-gao-ghi-nham-mot-chu" }
+      ]
+    },
+    {
+      "id": "con-dau-vi-tuc",
+      "title": "Chuỗi Con Dấu Đóng Vì Tức",
+      "teaser": "Một cuốn sổ gia truyền, một nhịp gõ muỗng, và một con dấu đóng xuống chỉ vì tức.",
+      "stories": [
+        { "novel": "chao-giu-thanh", "label": "Mở đầu" },
+        { "novel": "bat-chao-dang-vua" },
+        { "novel": "quan-chao-bi-kien" }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "L01",
+      "from": { "novel": "chin-muoi-ngay-truoc-khi-lang-chim", "chapter": "007", "match": "Cô nhẩm cái nhịp bốn mươi phút trong đầu" },
+      "to": { "novel": "bon-muoi-phut-lech-gio", "chapter": "003", "match": "Đỉnh lũ thực tế đến trễ hơn dự báo đúng bốn mươi phút." },
+      "seedHint": "Bốn mươi phút. Con số này chưa chịu nằm yên dưới đáy hồ.",
+      "fruitHint": "Đây không phải lần đầu thung lũng này gặp con số bốn mươi phút."
+    },
+    {
+      "id": "L09",
+      "from": { "novel": "chin-muoi-ngay-truoc-khi-lang-chim", "chapter": "001" },
+      "to": { "novel": "tieng-trong-truong-duoi-day-ho", "chapter": "001", "match": "Trường tiểu học Gò Nổi." },
+      "fruitHint": "Ngôi làng dưới đáy hồ này có câu chuyện của riêng nó, từ trước khi nước dâng."
+    },
+    {
+      "id": "L02",
+      "from": { "novel": "tieng-trong-truong-duoi-day-ho", "chapter": "006", "match": "đứng một lúc nhìn cục pin trong tay" },
+      "to": { "novel": "bon-muoi-phut-lech-gio", "chapter": "007", "match": "tháo một cục pin" },
+      "seedHint": "Một việc rất nhỏ, chỉ để tiếng tích tắc thôi kêu. Nó có thật sự không ảnh hưởng tới ai?",
+      "fruitHint": "Người tháo cục pin là ai, và vì sao? Có một truyện biết câu trả lời."
+    },
+    {
+      "id": "L10",
+      "from": { "novel": "tieng-trong-truong-duoi-day-ho", "chapter": "006", "match": "đứng một lúc nhìn cục pin trong tay" },
+      "to": { "novel": "chuyen-do-cuoi-tre-bon-muoi-phut", "chapter": "006", "match": "tháo một cục pin" },
+      "seedHint": "Ở rất xa hạ lưu, có hai người mà người thợ lặn sẽ không bao giờ gặp.",
+      "fruitHint": "Người lặn xuống đáy hồ ấy có tên, có nỗi sợ, và có một câu chuyện."
+    },
+    {
+      "id": "L03",
+      "from": { "novel": "bon-muoi-phut-lech-gio", "chapter": "008", "match": "Bến đò Phú Sa, xã Phú Sa" },
+      "to": { "novel": "chuyen-do-cuoi-tre-bon-muoi-phut", "chapter": "006", "match": "Nếu đỉnh lũ đến đúng giờ" },
+      "seedHint": "Một dòng phụ lục đọc lướt. Hai người trên chiếc đò ấy đã trải qua đêm đó thế nào?",
+      "fruitHint": "Có người đã tìm ra vì sao đêm đó lũ về trễ, trong một vụ án mạng."
+    },
+    {
+      "id": "L04",
+      "from": { "novel": "ong-vua-gao-ghi-nham-mot-chu", "chapter": "004", "match": "Ông viết: Nhà Sương, Sa Kỳ." },
+      "to": { "novel": "bua-com-giao-thua-thieu-mot-bao-gao", "chapter": "002", "match": "Anh viết nhầm. Anh đeo nhầm kính của vợ." },
+      "seedHint": "Hai mươi bao gạo không tới. Ở đầu kia, có một mâm cơm Tết đang chờ.",
+      "fruitHint": "Người bán gạo viết nhầm ấy cũng có một cái Tết rất dài."
+    },
+    {
+      "id": "L05",
+      "from": { "novel": "ong-vua-gao-ghi-nham-mot-chu", "chapter": "006", "match": "Thằng nhỏ nhà tui đang ốm" },
+      "to": { "novel": "muoi-mot-nguoi-tren-tau-chin-nguoi", "chapter": "002", "match": "là gạo thơm Điện Biên" },
+      "seedHint": "Một ký gạo mua vội ở chợ cảng. Nhiều năm sau, ngoài khơi, nó còn được nhắc tới.",
+      "fruitHint": "Vì sao một cảng cá miền Trung lại có gạo Điện Biên? Có một truyện kể chuyện đó."
+    },
+    {
+      "id": "L06",
+      "from": { "novel": "chao-giu-thanh", "chapter": "002", "match": "thì nấu cho người ta nhớ nhà" },
+      "to": { "novel": "bat-chao-dang-vua", "chapter": "002", "match": "Cháo hành rang. Món cháo nghèo nhất trên đời." },
+      "seedHint": "Cách thứ chín sẽ còn được nấu lại, trong một căn bếp mà người viết nó không thể ngờ.",
+      "fruitHint": "Cuốn sổ chín cách làm no này ra đời giữa một thành bị vây."
+    },
+    {
+      "id": "L11",
+      "from": { "novel": "chao-giu-thanh", "chapter": "004", "match": "ba tiếng, hai tiếng, ngừng, ba tiếng" },
+      "to": { "novel": "bat-chao-dang-vua", "chapter": "006", "match": "Ba hai ba hai" },
+      "seedHint": "Nhịp gõ muỗng này sẽ truyền qua nhiều đời, và có lúc cứu cả một kinh thành.",
+      "fruitHint": "Nhịp gõ này có từ rất lâu, từ một người thầy bếp già."
+    },
+    {
+      "id": "L07",
+      "from": { "novel": "bat-chao-dang-vua", "chapter": "007", "match": "Con dấu đỏ in lên giấy dó vàng" },
+      "to": { "novel": "quan-chao-bi-kien", "chapter": "005", "match": "Ngự Thiện Phó Ấn,” cô đọc." },
+      "seedHint": "Một con dấu đóng vì tức. Hai trăm năm sau, nó sẽ được đọc lại.",
+      "fruitHint": "Ai đã đóng con dấu này, và đêm đó họ đã nghĩ gì?"
+    },
+    {
+      "id": "L08",
+      "from": { "novel": "nguoi-cuoi-cung-nho-ten-pho", "chapter": "001", "match": "Tạ Minh Khuê nhìn thấy một chữ biến mất" },
+      "to": { "novel": "quan-chao-bi-kien", "chapter": "005", "match": "Em là Khuê. Tạ Minh Khuê." },
+      "seedHint": "Người phục chế ở phòng tầng ba này còn soi đèn cho một cuốn sổ khác.",
+      "fruitHint": "Cô phục chế này có một đêm Trung thu rất lạ, kể ở một truyện khác."
+    }
+  ]
+}
