@@ -2440,5 +2440,117 @@
       "Đấu trí",
       "Gia đình"
     ]
+  },
+  {
+    "id": "tieng-trong-truong-duoi-day-ho",
+    "title": "Tiếng Trống Trường Dưới Đáy Hồ",
+    "author": "Dạ Vũ Lam",
+    "description": "Mùa khô thứ hai sau khi hồ thủy điện Sương 3 tích nước, thợ lặn Mạc Đình Sơn nhận hợp đồng ba mươi ngày dọn những cột điện, dây thép và mái tôn còn sót dưới đáy lòng hồ, nơi làng Gò Nổi đã nằm yên dưới mười tám mét nước. Đêm đầu tiên trên chiếc sà lan neo giữa hồ, anh nghe từ dưới đáy vọng lên ba hồi trống, mỗi hồi ba tiếng, đúng nhịp trống vào lớp. Người ở khu tái định cư Đồng Mới bảo đó là trống trường Gò Nổi, cái trống bị bỏ lại vì rách mặt, vẫn điểm danh đủ mười một đứa học trò mỗi sáng. Anh kỹ thuật viên trạm quan trắc thì bảo đó là tiếng búa nước của cửa nhận nước. Còn Sơn, người đàn ông từng lặn vớt xác sáu năm cho hải quân và chưa bao giờ sợ bóng tối dưới nước, lại bắt đầu nghe tiếng trống trong cả nhịp van thở của chính mình. Dưới đáy hồ có một ngôi trường với hàng tên học trò viết phấn không chịu tan, một cái trống treo trên xà nhà không bao giờ mục, và một cái hộp sắt nhỏ chớp đèn đỏ, tích tắc suốt đêm ngày như một trái tim không ai còn nhớ để làm gì. Một truyện kinh dị về những tiếng gọi dưới nước, về nỗi sợ khiến người ta làm những việc nhỏ tưởng chẳng ảnh hưởng tới ai, và về những đứa trẻ chỉ muốn được nghe trống tan trường.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 8,
+    "latestChapter": "008",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Kinh dị",
+      "Bí ẩn",
+      "Tâm lý"
+    ]
+  },
+  {
+    "id": "bon-muoi-phut-lech-gio",
+    "title": "Bốn Mươi Phút Lệch Giờ",
+    "author": "Lạc Thanh Phong",
+    "description": "Đêm mười tám tháng mười, lũ sông Sương về sớm hai tuần, và sáng hôm sau người ta vớt được xác ông Lê Văn Bổn, trưởng trạm thủy văn Hạ Sương ba mươi mốt năm, mắc trong bụi tre cách trạm bốn trăm mét. Công an huyện kết luận tai nạn: ông ra đọc cọc thủy chí đúng lúc đỉnh lũ ập về lúc mười giờ đêm, và một nhân chứng đáng tin, phó ban chỉ huy phòng chống thiên tai của xã, thề đã tận mắt thấy con nước cuốn ông đi. Nghiêm Thục Anh, thanh tra thủy lợi ba mươi sáu tuổi luôn đeo chiếc đồng hồ bấm giờ của cha và tin rằng thời gian là nhân chứng duy nhất không biết nói dối, được cử về Hạ Sương chỉ để làm một việc khô khan: giải trình vì sao lệnh xả lũ của hồ Sương 3 phát ra trễ, khiến ba trăm hộ dân không kịp di dời đồ đạc. Nhưng cuốn sổ quan trắc viết tay của người chết ghi một dòng cuối cùng không khớp với bất cứ ai: Hai mươi hai giờ. Chưa đỉnh. Lũ trễ. Giữa một bản tin dự báo sai đúng bốn mươi phút, một cái cầu thang bê tông đáng lẽ phải ngập nước mà vẫn khô, một thẻ nhớ giấu trong giếng phao, những vệt nước đục mỗi đêm trên dòng sông và một trạm đo dự phòng dưới đáy hồ đã im lặng từ mùa khô mà không ai biết vì sao, Thục Anh phải chứng minh rằng bốn mươi phút ấy không chỉ làm ướt đồ đạc của ba trăm gia đình, mà còn làm sụp đổ chứng cứ ngoại phạm của một kẻ giết người. Một truyện trinh thám về những con số tưởng như vô hại, về những người ghi chép tỉ mỉ đến phút cuối đời, và về những khoảng thời gian nhỏ bé mà một ai đó, ở đâu đó, vô tình tạo ra.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 8,
+    "latestChapter": "008",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Trinh thám",
+      "Bí ẩn",
+      "Đấu trí"
+    ]
+  },
+  {
+    "id": "chuyen-do-cuoi-tre-bon-muoi-phut",
+    "title": "Chuyến Đò Cuối Trễ Bốn Mươi Phút",
+    "author": "Hạ Vân Khê",
+    "description": "Hai năm làm cô giáo cắm bản ở xã Phú Sa bên sông Sương, Hà An Nhiên chưa một lần dám ngồi giữa đò. Cô luôn ngồi ở mũi, ôm chặt chiếc cặp sách, mắt nhìn thẳng sang bờ bên kia như thể chỉ cần nhìn đủ lâu thì con sông sẽ ngắn lại. Người lái đò Nguyễn Thạch, ba mươi tuổi, ít nói, cục mịch, không bao giờ nhìn cô quá hai giây, nhưng có một thói quen kỳ lạ thừa hưởng từ người cha đã mất: ghi chép từng chuyến đò vào một cuốn sổ học trò bọc nylon. Đêm mười tám tháng mười, đêm cuối cùng trước khi An Nhiên rời Phú Sa mãi mãi, loa xã thông báo đỉnh lũ sẽ về lúc mười giờ hai mươi và cấm đò sau chín giờ. Cô lỡ chuyến chín giờ vì bữa cơm chia tay của học trò, đứng ở bến lúc chín giờ rưỡi với chiếc vali và tấm vé xe bốn giờ sáng. Thạch từ chối, rồi đồng ý. Mười lăm phút sang sông, còn dư bốn mươi lăm phút trước lũ. Nhưng giữa dòng, máy đò tắt. Hai người trôi dạt vào một cồn cát giữa sông, trèo lên mái một căn chòi canh bỏ hoang, và ngồi chờ con nước sẽ giết họ đúng lúc mười giờ hai mươi. Nó không đến. Mười giờ rưỡi, mười giờ bốn mươi, nó vẫn chưa đến. Và trong khoảng thời gian không ai ngờ mình được sống thêm ấy, những điều không ai dám nói suốt hai năm bắt đầu được nói ra. Một truyện tình nhẹ nhàng về nỗi sợ nước, về một cuốn sổ đò ướt sũng, và về bốn mươi phút mà không ai biết là ai đã tặng cho họ.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 7,
+    "latestChapter": "007",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Ngôn tình",
+      "Tình cảm",
+      "Tâm lý"
+    ]
+  },
+  {
+    "id": "ong-vua-gao-ghi-nham-mot-chu",
+    "title": "Ông Vua Gạo Ghi Nhầm Một Chữ",
+    "author": "Ngô Khải Hưng",
+    "description": "Ba mươi năm đứng ở dãy gạo chợ đầu mối Cầu Nghệ, Phạm Hữu Quý, người cả chợ gọi là Quý Gạo, chưa từng giao nhầm một bao. Ông không dùng máy tính, không dùng điện thoại thông minh, chỉ có một cuốn sổ bìa đỏ ghi tay mọi đơn hàng từ Lào Cai tới Cà Mau, và một câu cửa miệng: gạo Điện Biên của Quý không bao giờ đi lạc. Tháng chạp năm ấy, cháu gái ông là Phạm Mai, cử nhân logistics vừa nghỉ việc ở một sàn thương mại điện tử, về chợ với một cái máy in tem, một ứng dụng quản lý kho và quyết tâm số hóa ông nội. Cùng lúc, Lưu Thế Sang, gã livestream bán gạo có ba trăm nghìn người theo dõi, mở sạp ngay đối diện, tuyên bố mình là Vua Gạo mới. Giữa cuộc chiến giá trước Tết, những màn livestream lúc ba giờ sáng, một con mèo tên Tạ chuyên ngủ trên bao gạo đắt nhất và một lô hàng Tết hai mươi bao gửi cho homestay của chị Tám trên Sa Pa, ông Quý đeo nhầm kính của vợ và viết vào phiếu gửi hàng một chữ: Sa Kỳ. Hai mươi bao gạo Điện Biên lên xe khách xuôi về một cảng cá ở Quảng Ngãi, nơi cũng có một bà Tám bán gạo, và lần đầu tiên trong ba mươi năm, gạo của Quý đi lạc. Một truyện hài hước về chữ tín, về những cuốn sổ tay không chịu chết, về hai thế hệ chỉ cãi nhau vì thương nhau, và về một chữ viết nhầm mà không ai trong chợ biết rồi sẽ đi xa đến đâu.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 7,
+    "latestChapter": "007",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Hài hước",
+      "Thương trường",
+      "Gia đình"
+    ]
+  },
+  {
+    "id": "bua-com-giao-thua-thieu-mot-bao-gao",
+    "title": "Bữa Cơm Giao Thừa Thiếu Một Bao Gạo",
+    "author": "Phương Minh Nguyệt",
+    "description": "Ba mươi năm trước, cô gái Hải Dương Lương Thị Tám theo chồng là một chàng trai H'Mông lên Sa Pa, mở homestay Nhà Sương trên sườn đồi mờ sương, và học cách nấu cơm bằng nồi gang trên bếp củi. Bảy năm trước, chồng chị mất. Năm năm trước, đứa con trai duy nhất là Giàng A Hùng bỏ đi Hàn Quốc sau một trận cãi nhau về những thửa ruộng bậc thang của cha, chỉ gọi điện về mỗi dịp lễ, mỗi lần không quá ba phút. Tết năm nay Hùng báo về, kèm một câu khiến chị mất ngủ: con có chuyện muốn bàn. Chị biết chuyện đó là gì. Một tập đoàn nghỉ dưỡng đang muốn mua cả quả đồi. Chị không biết nói gì với con, nên chị làm điều duy nhất một người mẹ biết làm: đặt hai mươi bao gạo Séng Cù của mối quen bảy năm dưới xuôi, để nấu cho con một nồi cơm ra mùi nhà. Nhưng hai mươi ba tháng chạp, gạo không về. Ông bán gạo dưới chợ đầu mối gọi điện xin lỗi, giọng run run: ông viết nhầm địa chỉ, gạo đã đi lạc tận một cảng cá miền Trung, và cả miền Bắc không còn một cân Séng Cù nào. Chiều hai mươi chín Tết, người đàn bà Kinh ấy khoác chiếc gùi tre, đi khắp bản xin gạo từng nhà. Và nồi cơm giao thừa nấu bằng gạo của chín gia đình, chín giống lúa khác nhau, đã làm sống lại một thứ mà hai mẹ con tưởng đã chôn theo người chồng, người cha. Một truyện gia đình ấm áp về những bữa cơm không trọn vẹn, những cuốn sổ ghi hạt giống, và những món quà đến từ một sai lầm không ai ngờ tới.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 7,
+    "latestChapter": "007",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Gia đình",
+      "Tâm lý",
+      "Tình cảm"
+    ]
+  },
+  {
+    "id": "bat-chao-dang-vua",
+    "title": "Bát Cháo Dâng Vua",
+    "author": "Trần Thiên Lộc",
+    "description": "Năm Thuận Đức thứ ba, kinh thành hạn hán chín tháng liền. Ngoài cổng thành, dân đói nằm la liệt dọc bờ sông cạn, còn trong cung, Thái hậu sắp mừng thọ năm mươi với một yến tiệc trăm món mà Quốc cữu Trịnh Hoành, người đang ngồi trên những kho thóc đầy ắp của triều đình, đã hứa sẽ là bữa tiệc xa hoa nhất ba đời. Lý Tố Hành, cô bé phụ bếp hai mươi hai tuổi ở Ngự Thiện Phòng, có một chiếc mũi ngửi ra được cả nỗi buồn của người nấu và một cuốn sổ bọc vải dầu gia truyền, cuốn Cửu Cứu Phương ghi chín cách làm no khi không còn gạo, chép qua tay bao đời từ những bếp lửa nơi biên ải. Khi Trịnh Quý phi muốn tìm một con dê tế thần cho cơn giận của Thái hậu, Tố Hành bị giao nấu món kết, món thứ một trăm, món mà không ai dám nấu. Cô không dâng vây cá hay yến sào. Cô dâng một bát cháo trắng rắc hành rang, theo cách thứ chín: khi hết cả tám cách thì nấu cho người ta nhớ nhà. Giữa những âm mưu hậu cung, một vạc cháo cứu đói bị bỏ độc, một vị hoàng đế trẻ chưa bao giờ được khóc thương mẹ đẻ, và nhịp gõ muỗng ba hai ba hai lan khắp những bếp lửa trong kinh thành, Tố Hành phải giữ cho bát cháo của người nghèo không bị biến thành chiến công của kẻ quyền quý. Một truyện cung đấu về những món ăn không có trong sử sách, những dòng chữ viết vội bên lề, và một bát cháo đi xa hơn tất cả những người đã nấu nó.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 7,
+    "latestChapter": "007",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Cung đấu",
+      "Mưu quyền",
+      "Cổ trang"
+    ]
+  },
+  {
+    "id": "quan-chao-bi-kien",
+    "title": "Quán Cháo Bị Kiện",
+    "author": "Phương Minh Nguyệt",
+    "description": "Lý Thu Quỳnh, luật sư sở hữu trí tuệ hai mươi chín tuổi, vừa được giao vụ việc đầu tiên đủ lớn để ghi vào hồ sơ thăng chức: đại diện chuỗi nhà hàng Ngự Thiện Đường khởi kiện một quán cháo vỉa hè ở phố cổ vì dám treo biển Cháo Ngự, nhãn hiệu mà chuỗi đã đăng ký độc quyền ba năm trước, kèm câu chuyện quảng cáo rằng món này do vua Thuận Đức tự tay sáng chế, có ghi trong Thực lục triều đình. Cô mở hồ sơ, đọc địa chỉ bị đơn, rồi đóng hồ sơ lại. Bị đơn là bà nội cô. Quán cháo ở đầu ngõ Bến Bạc ấy đã bán cháo hành rang năm mươi hai năm, dưới một tấm biển sơn tay đã tróc: Cháo ngự, cháo dân. Bà Lý Thị Gừng bảy mươi tám tuổi không biết nhãn hiệu là gì, chỉ biết cháo nhà mình là của nhà mình, và dưới bàn thờ có một cuốn sổ bọc vải dầu mà bà không cho người ngoài xem. Giữa một công ty luật không muốn mất khách, một ông giám đốc chuỗi nhà hàng tin chắc vào bảy dòng chữ trong sử sách, cả một con ngõ gõ muỗng vào nồi trước cửa cơ quan nhà nước, một người phục chế ở phòng tầng ba soi đèn cực tím lên một trang giấy dó hai trăm năm tuổi, và một dòng chữ bên lề kèm con dấu đỏ mà ai đó đã đóng xuống chỉ vì tức, Quỳnh phải chọn đứng về phía nào, và chứng minh một điều tưởng như không thể chứng minh: bát cháo này chưa bao giờ là của vua. Một truyện đô thị dí dỏm và ấm áp về những món ăn không ai sở hữu được, những cuốn sổ ghi tiếp qua mười mấy đời, và những dòng chữ nhỏ đợi hai trăm năm để được đọc.",
+    "cover": "images/default.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 7,
+    "latestChapter": "007",
+    "updatedAt": "2026-12-12",
+    "genres": [
+      "Đô thị",
+      "Gia đình",
+      "Hài hước"
+    ]
   }
 ]
