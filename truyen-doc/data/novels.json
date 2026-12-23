@@ -2584,5 +2584,21 @@
       "Tâm lý",
       "Gia đình"
     ]
+  },
+  {
+    "id": "phong-kich-ban-so-bon",
+    "title": "Phòng Kịch Bản Số Bốn",
+    "author": "Lạc Thanh Phong",
+    "description": "Vở kịch cuối cùng của Thẩm Diệu An bán được mười một ghế trong một cái rạp hai trăm bốn chục chỗ. Hết tiền, cô gật đầu với một lời mời lương cao ở bên kia biên giới, và chỉ hiểu mình ký vào cái gì khi cánh cổng sắt đã đóng lại sau lưng. Người ta không cần cô gọi điện. Người ta cần cô viết: viết vai, viết thoại, viết chỗ ngập ngừng, sao cho người lạ ở đầu dây bên kia tin và khóc. Dưới gầm bàn của phòng số bốn, soạn giả trước cô đã khắc lại ba chữ: đừng viết hay. Nhưng An đã lỡ. Trong phòng có hai mươi ba con người bị nhốt chung, một ông quản lý từng làm nghề nhắc tuồng, một kẻ đang lén báo tin, và một thằng nhỏ thợ điện cái gì cũng đếm. Cách đó bốn trăm cây số, một cô giáo dạy văn về hưu nghe cuộc gọi lừa mình, và bắt gặp một câu ca dao bị đọc sai đúng một chữ. Từ chữ sai ấy, một đường dây bí mật được nối bằng lỗi chính tả, tiếng gõ tay và những bài chấm điểm mực đỏ. Để đưa mọi người ra khỏi bốn bức tường, An phải viết vở diễn liều lĩnh nhất đời mình, ngay trước mắt những kẻ đang canh giữ cô.",
+    "cover": "images/novels/phong-kich-ban-so-bon.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 22,
+    "latestChapter": "022",
+    "updatedAt": "2026-12-23",
+    "genres": [
+      "Đấu trí",
+      "Tâm lý",
+      "Hiện đại"
+    ]
   }
 ]
