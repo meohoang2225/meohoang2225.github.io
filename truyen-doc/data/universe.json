@@ -33,6 +33,17 @@
         { "novel": "bat-chao-dang-vua" },
         { "novel": "quan-chao-bi-kien" }
       ]
+    },
+    {
+      "id": "dem-ham-ba",
+      "title": "Chuỗi Đêm Hăm Ba",
+      "secret": true,
+      "teaser": "Cùng một tuần giáp Tết, cùng một thị xã đầy sương. Ba câu chuyện đều kể sự thật, nhưng phải đọc đủ ba mới biết ai đã làm gì cho ai.",
+      "stories": [
+        { "novel": "nhung-thu-da-mat-dang-quay-ve" },
+        { "novel": "dem-do-em-khong-ra-ga" },
+        { "novel": "ten-trom-di-tra-do" }
+      ]
     }
   ],
   "links": [
@@ -111,6 +122,90 @@
       "to": { "novel": "quan-chao-bi-kien", "chapter": "005", "match": "Em là Khuê. Tạ Minh Khuê." },
       "seedHint": "Người phục chế ở phòng tầng ba này còn soi đèn cho một cuốn sổ khác.",
       "fruitHint": "Cô phục chế này có một đêm Trung thu rất lạ, kể ở một truyện khác."
+    },
+    {
+      "id": "L12",
+      "from": { "novel": "ten-trom-di-tra-do", "chapter": "003", "match": "Để vậy thấy hơi khô khan" },
+      "to": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "001", "match": "đúng giữa khăn trải, có một cái đồng hồ để bàn" },
+      "seedHint": "Trả nồi đừng trả nồi không. Nhưng người mở mắt ra thấy nó lúc năm giờ sáng thì nghĩ khác.",
+      "fruitHint": "Ai đã lên dây cót cho con gà này, và người đó đi về bằng tư thế nào?"
+    },
+    {
+      "id": "L13",
+      "from": { "novel": "ten-trom-di-tra-do", "chapter": "004", "match": "cất lên giọng con gái ông năm sáu tuổi" },
+      "to": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "003", "match": "cất lên tiếng một đứa con gái" },
+      "seedHint": "Phía bên kia tấm drap, có người đang đứng trên cầu thang.",
+      "fruitHint": "Tiếng gọi này có thật, và chủ nhân của nó đang nấu mì chờ ba về."
+    },
+    {
+      "id": "L14",
+      "from": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "004", "match": "Còn thiếu gì nữa không? Cứ nói với chị" },
+      "to": { "novel": "ten-trom-di-tra-do", "chapter": "005", "match": "Còn thiếu gì nữa không? Cứ nói với chị" },
+      "seedHint": "Câu hỏi này đã được đọc rất kỹ, đọc tới bốn lần.",
+      "fruitHint": "Người viết câu này không viết cho người vừa đọc nó."
+    },
+    {
+      "id": "L15",
+      "from": { "novel": "ten-trom-di-tra-do", "chapter": "005", "match": "NGOÀI GỐC KHẾ LẠNH LẮM" },
+      "to": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "006", "match": "NGOÀI GỐC KHẾ LẠNH LẮM" },
+      "seedHint": "Một câu thưa chuyện cho phải phép, sắp đổi số phận của một căn nhà.",
+      "fruitHint": "Người viết câu này đã ngồi ở đâu trước đó một tiếng?"
+    },
+    {
+      "id": "L16",
+      "from": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "006", "match": "Út ơi! Chạy đi em!" },
+      "to": { "novel": "ten-trom-di-tra-do", "chapter": "005", "match": "Út ơi! Chạy đi em!" },
+      "seedHint": "Tiếng la này đã cứu một mạng người, không phải người cô gọi.",
+      "fruitHint": "Phía sau công tắc đèn là một người chị đã đợi hai mươi năm để la câu này."
+    },
+    {
+      "id": "L17",
+      "from": { "novel": "ten-trom-di-tra-do", "chapter": "003", "match": "cái này trả chung với con lật đật" },
+      "to": { "novel": "dem-do-em-khong-ra-ga", "chapter": "004", "match": "rút từ trong ngực áo ra lá thư của anh" },
+      "seedHint": "Trả lộn một căn nhà, lệch hai cuộc đời.",
+      "fruitHint": "Lá thư đã đi một vòng rất kỳ cục mới tới được đây."
+    },
+    {
+      "id": "L18",
+      "from": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "004", "match": "Cô chìa lá thư ra" },
+      "to": { "novel": "dem-do-em-khong-ra-ga", "chapter": "007", "match": "Cái này là tang vật" },
+      "seedHint": "Lá thư này sẽ còn được đọc thêm một lần nữa, bởi đúng người.",
+      "fruitHint": "Người đem lá thư tới đây đã chạy xuống ga với một nỗi sợ khác hẳn."
+    },
+    {
+      "id": "L19",
+      "from": { "novel": "dem-do-em-khong-ra-ga", "chapter": "003", "match": "tiện tay bấm luôn một viên chì" },
+      "to": { "novel": "ten-trom-di-tra-do", "chapter": "004", "match": "Ông quay về nhà vì câu đó" },
+      "seedHint": "Người ta không biết mình vừa cứu ai. Cũng không biết trong bao có gì.",
+      "fruitHint": "Sợi dây gai ấy do ai cột, và đêm đó người ấy đang đợi điều gì?"
+    },
+    {
+      "id": "L20",
+      "from": { "novel": "dem-do-em-khong-ra-ga", "chapter": "006", "match": "Kiểu đó cháy" },
+      "to": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "007", "match": "Kiểu đó cháy" },
+      "seedHint": "Một câu nói dối, và một người chị quá mệt để thắc mắc.",
+      "fruitHint": "Kiểu hai mươi ba không hề cháy."
+    },
+    {
+      "id": "L21",
+      "from": { "novel": "dem-do-em-khong-ra-ga", "chapter": "008", "match": "cô kẹp thêm một tấm trắng đen" },
+      "to": { "novel": "ten-trom-di-tra-do", "chapter": "007", "match": "Nó chụp đúng Ông Táo" },
+      "seedHint": "Tấm hình này sẽ được coi một mình, trong buồng, cho tới tối.",
+      "fruitHint": "Người rửa tấm hình này đã mất gì trong cái hộp thiếc?"
+    },
+    {
+      "id": "L22",
+      "from": { "novel": "ten-trom-di-tra-do", "chapter": "003", "match": "Cái hộp chạm đá kêu một tiếng cạch" },
+      "to": { "novel": "dem-do-em-khong-ra-ga", "chapter": "001", "match": "một tiếng cạch của thiếc chạm vào đá" },
+      "seedHint": "Trên lầu có người còn thức, và nghe hết.",
+      "fruitHint": "Người vừa đi ngang có một cái lưng rất đau."
+    },
+    {
+      "id": "L23",
+      "from": { "novel": "nhung-thu-da-mat-dang-quay-ve", "chapter": "008", "match": "HẾT LẠNH RỒI CHỊ HAI" },
+      "to": { "novel": "ten-trom-di-tra-do", "chapter": "008", "match": "HẾT LẠNH RỒI CHỊ HAI" },
+      "seedHint": "Hỏi thử người viết hai câu kia xem.",
+      "fruitHint": "Buổi sáng mùng một, có người đã khóc trên trang giấy này."
     }
   ]
 }
