@@ -13,6 +13,10 @@
    "match" là một đoạn chữ nguyên văn nằm trong đoạn văn cần
    gắn 🦋; bỏ "match" ở đầu nào thì đầu đó không có 🦋.
 
+   Chuỗi bí mật: ghi "secret": true thì 🦋 và mục "Truyện liên
+   quan" của truyện chỉ hiện khi người đọc tới chương cuối
+   truyện đó (sau đó mở luôn ở mọi chương để đọc lại).
+
    Phụ thuộc: reader.js phát sự kiện reader:chapterLoaded.
    ========================================================= */
 
@@ -22,6 +26,7 @@
 
     const DATA_URL = "data/universe.json";
     const LIST_URL = "data/novels.json";
+    const UNLOCK_KEY = "universeUnlocked";
 
     let dataPromise = null;
     let latestKey = "";
@@ -96,6 +101,49 @@
     function titleOf(universe, novelId) {
 
         return universe.titles[novelId] || novelId;
+    }
+
+
+    /* ---------------------------------------------------------
+       CHUỖI BÍ MẬT
+    --------------------------------------------------------- */
+
+    function isSecret(universe, novelId) {
+
+        return universe.chains.some(function (c) {
+            return c.secret && (c.stories || []).some(function (s) {
+                return s.novel === novelId;
+            });
+        });
+    }
+
+
+    function readUnlocked() {
+
+        try { return JSON.parse(localStorage.getItem(UNLOCK_KEY)) || {}; }
+        catch (e) { return {}; }
+    }
+
+
+    function unlock(novelId) {
+
+        const all = readUnlocked();
+
+        all[novelId] = true;
+
+        try { localStorage.setItem(UNLOCK_KEY, JSON.stringify(all)); }
+        catch (e) { /* bỏ qua */ }
+    }
+
+
+    function hideRelated() {
+
+        const box = document.getElementById("universeRelated");
+
+        if (box) {
+            box.hidden = true;
+            box.innerHTML = "";
+        }
     }
 
 
@@ -354,6 +402,11 @@
             html += '<div class="ur-chain">';
             html += '<div class="ur-chain-title">' + escapeHtml(c.title) + "</div>";
 
+            if (c.secret) {
+                html += '<div class="ur-teaser">Bạn vừa mở khóa chuỗi này. Đọc lại từ <a href="' +
+                    readerUrl(novelId) + '">chương 1</a>, các dấu 🦋 đã hiện ra.</div>';
+            }
+
             if (c.teaser) {
                 html += '<div class="ur-teaser">' + escapeHtml(c.teaser) + "</div>";
             }
@@ -428,10 +481,25 @@
         const key = novelId + "/" + chapterId;
         latestKey = key;
 
+        const isLast = Array.isArray(detail.chapters) &&
+            detail.chapters.length > 0 &&
+            detail.index >= detail.chapters.length - 1;
+
         loadData()
             .then(function (universe) {
                 // Người đọc đã chuyển chương khác trong lúc chờ tải.
                 if (key !== latestKey) { return; }
+
+                if (isSecret(universe, novelId)) {
+
+                    if (isLast) { unlock(novelId); }
+
+                    if (!isLast && !readUnlocked()[novelId]) {
+                        hideRelated();
+                        return;
+                    }
+                }
+
                 renderMarks(universe, novelId, chapterId);
                 renderRelated(universe, novelId);
             })

@@ -2616,5 +2616,53 @@
       "Cổ trang",
       "Mưu quyền"
     ]
+  },
+  {
+    "id": "nhung-thu-da-mat-dang-quay-ve",
+    "title": "Những Thứ Đã Mất Đang Quay Về",
+    "author": "Dạ Vũ Lam",
+    "description": "Hai mươi năm trước, đúng đêm hăm ba tháng Chạp, em gái chín tuổi của Thục Đoan biến mất khỏi nhà cùng một chiếc đồng hồ con gà, một con lật đật và một cái máy ảnh. Hai mươi năm sau, cũng đêm ấy, Đoan về căn nhà gỗ trên dốc Cối Xay để ký giấy bán nhà, và sáng ra thấy chiếc đồng hồ đang chạy giữa bàn bếp. Đêm kế, một bàn tay nhỏ in trên kính cửa, ở mặt trong. Rồi một mùi thơm khét rất quen lúc một giờ rưỡi sáng, tiếng xương kêu trên sàn gỗ, giọng một đứa trẻ gọi ba trong bóng tối. Từng món đồ đã mất lần lượt trở về đúng thứ tự trong tờ khai năm xưa. Người mẹ lẫn trí thì mừng rỡ đặt sẵn đôi dép con nít dưới gốc khế. Người cha dượng hiền lành thì thức trắng đêm với một tay giấu dưới mền. Còn Đoan lấy cuốn vở cũ của em, viết vào đó một câu hỏi, và có ai đó đã trả lời. Một truyện ma về những điều cả nhà đều biết mà không ai chịu nghe.",
+    "cover": "images/novels/nhung-thu-da-mat-dang-quay-ve.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 8,
+    "latestChapter": "008",
+    "updatedAt": "2026-12-23",
+    "genres": [
+      "Kinh dị",
+      "Bí ẩn",
+      "Gia đình"
+    ]
+  },
+  {
+    "id": "dem-do-em-khong-ra-ga",
+    "title": "Đêm Đó Em Không Ra Ga",
+    "author": "Hạ Vân Khê",
+    "description": "Lê Diệp Miên, bốn mươi ba tuổi, chủ tiệm ảnh phim cuối cùng của thị xã sương mù Vân Đài, còn một tuần nữa là đóng cửa tiệm thì người đàn ông năm xưa đẩy cửa bước vào. Hai mươi năm trước Trần Hữu Lâm lên chuyến tàu năm giờ mười lăm mà không nói với cô một tiếng. Lạ một điều, bây giờ gặp lại, chính anh mới là người tỏ ra tha thứ. Anh về để lái chuyến tàu chót trước khi nhà ga bị khai tử, cô được thuê chụp lại những ngày cuối của nó, và cả hai đều quá kiêu hãnh để hỏi nhau câu duy nhất cần hỏi. Rồi một chiếc hộp thiếc mất trộm từ lâu bỗng nằm trước bậc thềm. Rồi một người đàn bà lạ mặc áo xám chạy xuống sân ga, trong tay cầm lá thư chưa từng được mở. Có những câu trả lời đúng sự thật mà vẫn làm hại người mình thương, và có một bức thư tình phải đọc trong phòng hỏi cung, trễ hai mươi năm. Một chuyện tình muộn, hóm hỉnh và ấm, về những người đợi quá lâu mà quên mất chuyện gõ cửa.",
+    "cover": "images/novels/dem-do-em-khong-ra-ga.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 8,
+    "latestChapter": "008",
+    "updatedAt": "2026-12-23",
+    "genres": [
+      "Ngôn tình",
+      "Tình cảm",
+      "Tâm lý"
+    ]
+  },
+  {
+    "id": "ten-trom-di-tra-do",
+    "title": "Tên Trộm Đi Trả Đồ",
+    "author": "Ngô Khải Hưng",
+    "description": "Ông Tư Nhẹ từng là tên trộm nhẹ chân nhất tỉnh. Bây giờ ông năm mươi tám tuổi, nặng bảy mươi tám ký, bán bắp nướng, và mỗi lần nhấc chân thì đầu gối kêu rắc một tiếng cả xóm nghe. Khổ nỗi con gái ông sắp cưới một anh trung úy công an, ông sui lại là công an về hưu vẫn còn cay cú vụ mất cái radio hai mươi năm trước. Mà cái radio đó đang nằm dưới gầm giường ông. Giữ lời hứa với người vợ đã khuất, trước ngày cưới ông Tư phải lẻn vào lại từng nhà mình đã trộm trong một đêm hăm ba tháng Chạp để trả cho hết: một con gà chọi, một hàm răng giả, cái radio oan nghiệt, và mấy món đồ của căn nhà mà ông không muốn nhắc tới. Trả đồ hóa ra khó hơn lấy đồ gấp mười lần, nhất là khi cái cửa thông gió ngày xưa bây giờ chỉ vừa được nửa người ông. Một truyện cười ra nước mắt về món nợ cuối cùng không nằm trong bao tải.",
+    "cover": "images/novels/ten-trom-di-tra-do.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 8,
+    "latestChapter": "008",
+    "updatedAt": "2026-12-23",
+    "genres": [
+      "Hài hước",
+      "Gia đình",
+      "Tình cảm"
+    ]
   }
 ]
