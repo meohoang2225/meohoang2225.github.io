@@ -2664,5 +2664,21 @@
       "Gia đình",
       "Tình cảm"
     ]
+  },
+  {
+    "id": "hai-dua-tre-ve-nham-nha",
+    "title": "Hai Đứa Trẻ Về Nhầm Nhà",
+    "author": "Phương Minh Nguyệt",
+    "description": "Kiến trúc sư Hồ Bích Ngân, ba mươi sáu tuổi, là người cái gì cũng ghi vào bảng. Trong bảng về cô con gái tám tuổi Đặng Minh Khuê, ở nhà gọi là Bống, chỉ có một ô bị ghi sai: ô nhóm máu. Từ ô ấy, chị lần ngược về một đêm bão ở trạm xá làng chài Bãi Rêu, nơi có hai bé gái chào đời cách nhau một tiếng ba mươi lăm phút, dưới một ngọn đèn duy nhất. Cách thành phố chín mươi hai cây số, trong căn nhà cửa xanh sát biển, người đàn ông vá lưới Đỗ Văn Lành, bốn mươi mốt tuổi, góa vợ, nuôi Đỗ Hải Âu: con bé cãi thắng cả lái buôn, dậy từ bốn giờ hai mươi sáng để ngó ghe cha về, gặp nắng là hắt hơi đúng ba cái, y như chồng chị. Người lớn hai nhà bối rối rồi giành nhau. Hai đứa trẻ thì ngồi trên cầu gỗ soạn một bản hiệp ước chín điều, ký bằng mực nang, trong đó có điều bảy: ai đang giấu chuyện gì về tụi con thì phải nói, hạn chót là hết hè. Mùa hè ấy, mỗi người lớn lần lượt phải mở cái ngăn mình đã khóa gần chín năm. Một câu chuyện ấm, nhiều tiếng cười, về việc hai cánh tay thì ôm được mấy đứa.",
+    "cover": "images/novels/hai-dua-tre-ve-nham-nha.jpg",
+    "status": "Hoàn thành",
+    "chapterCount": 22,
+    "latestChapter": "022",
+    "updatedAt": "2026-12-23",
+    "genres": [
+      "Gia đình",
+      "Tâm lý",
+      "Đô thị"
+    ]
   }
 ]
